@@ -13,7 +13,6 @@ public class Main {
 
         tugasAgama.perbaruiStatus(StatusTugas.BELUM_DIMULAI);
         tugasAgama.perbaruiStatus(StatusTugas.SELESAI);
-        tugasAgama.perbaruiStatus(StatusTugas.SEDANG_DIKERJAKAN); // ini tidak akan mengubah status karena sudah selesai
 
         tugasPbo.tampilkanInfo();
         tugasBasisData.tampilkanInfo();
