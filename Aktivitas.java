@@ -11,7 +11,7 @@ public class Aktivitas {
         this.bobotSks = bobotSks;
         this.status = StatusTugas.BELUM_DIMULAI;
         this.aktif = true;
-        totalAktivitas++; // bertambah setiap object dibuat
+        totalAktivitas++; // totalAktivitas akan bertambah setiap object dibuat
     }
 
     // Passing parameter berupa enum StatusTugas

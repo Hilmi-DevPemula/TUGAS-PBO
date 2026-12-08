@@ -1,9 +1,10 @@
 public class TugasKuliah extends Aktivitas {
     private String mataKuliah;
-    private int sisaHariDeadline; // type data int
+    private int sisaHariDeadline;
 
     public TugasKuliah(String judul, int bobotSks, String mataKuliah, int sisaHariDeadline) {
-        super(judul, bobotSks); // memanggil constructor superclass
+        super(judul, bobotSks); 
+        // ini untuk nmemanggil constructor superclass
         this.mataKuliah = mataKuliah;
         this.sisaHariDeadline = sisaHariDeadline;
     }
