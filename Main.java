@@ -17,7 +17,8 @@ public class Main {
         tugasPbo.tampilkanInfo();
         tugasBasisData.tampilkanInfo();
         tugasAgama.tampilkanInfo();
-        // Untuk Mengakses variabel static langsung lewat nama class
+
+        
         System.out.println("Total aktivitas yang pernah dibuat: " + Aktivitas.totalAktivitas);
     }
 }
